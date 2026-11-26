@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d24">
+  <meta name="description" content="A beautiful birthday surprise made especially for Rani.">
+  <title>Happy Birthday Wifeyy ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div><div class="background-orb orb-one"></div><div class="background-orb orb-two"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <audio id="birthdayMusic" loop preload="none"><source src="birthday.mp3" type="audio/mpeg"></audio>
+  <button class="music-btn" id="musicBtn" aria-label="Toggle background music" title="Music"><span id="musicIcon">♫</span></button>
+
+  <section class="screen active" id="lockScreen">
+    <div class="phone">
+      <div class="phone-notch"></div>
+      <div class="phone-top"><span id="phoneTime">12:00</span><span>● ● ●</span></div>
+      <div class="lock-content">
+        <div class="lock-icon">🔐</div><p class="eyebrow">A LITTLE SURPRISE AWAITS</p>
+        <h1>Unlock Your <span>Surprise</span></h1>
+        <p class="lock-subtitle">A special day deserves a special surprise.</p>
+        <div class="pin-dots" id="pinDots" aria-label="Six digit passcode"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="pin-message" id="pinMessage" aria-live="polite">Enter your 6-digit password</p>
+        <div class="keypad">
+          <button class="key" data-number="1">1</button><button class="key" data-number="2">2</button><button class="key" data-number="3">3</button>
+          <button class="key" data-number="4">4</button><button class="key" data-number="5">5</button><button class="key" data-number="6">6</button>
+          <button class="key" data-number="7">7</button><button class="key" data-number="8">8</button><button class="key" data-number="9">9</button>
+          <button class="key empty-key" disabled></button><button class="key" data-number="0">0</button><button class="key delete" id="deletePin" aria-label="Delete last digit">⌫</button>
+        </div>
+        <p class="pin-hint">Hint: set your own code in script.js</p>
+      </div><div class="home-line"></div>
+    </div>
+  </section>
+
+  <section class="screen" id="welcomeScreen"><div class="welcome-content">
+    <div class="mini-stars">✦ ✧ ✦</div><div class="welcome-icon">🌷</div><p class="eyebrow">THE MOMENT HAS ARRIVED</p>
+    <h1>Hey, <span>Wifeyy</span> ❤️</h1><div class="welcome-divider"><span>✧</span></div>
+    <p class="welcome-text">Someone has prepared a little journey just for you. It isn't just a birthday wish... It's a collection of beautiful surprises, created to make your special day even brighter.</p>
+    <button class="main-btn" id="startBtn">Begin The Surprise <span>→</span></button>
+    <div class="bottom-decoration">Made with love and happiness ✨</div>
+  </div></section>
+
+  <section class="screen" id="giftScreen"><div class="gift-content">
+    <p class="eyebrow">FIRST SURPRISE</p><h2>Something Special <span>Is Waiting...</span></h2><p class="section-subtitle">A little gift, filled with happiness.</p>
+    <p class="gift-hint">Tap the gift to open it 🎁</p>
+    <button class="gift-area" id="giftArea" aria-label="Open the birthday gift">
+      <div class="gift-glow"></div><div class="gift-box" id="giftBox"><div class="gift-lid"><div class="ribbon-horizontal"></div><div class="bow"></div></div><div class="gift-body"><div class="ribbon-vertical"></div></div></div><div class="gift-shadow"></div>
+    </button>
+    <div class="gift-result" id="giftResult"><div class="balloons"><span>🎈</span><span>🎈</span><span>🎈</span></div><div class="gift-heart">💖</div><h2>Happy Birthday</h2><h1>Wifeyy</h1><p>And this is only the beginning...</p><button class="main-btn" id="messageBtn">Continue <span>→</span></button></div>
+  </div></section>
+
+  <section class="screen" id="messageScreen"><div class="letter-wrapper">
+    <div class="envelope-icon">💌</div><p class="eyebrow">A LITTLE LETTER</p><h2>A Special Note <span>For You</span></h2><p class="section-subtitle">Some wishes deserve more than just a message.</p>
+    <div class="letter-card"><div class="letter-decoration">✦</div><div class="letter-top">Dear Janu,</div><p id="typewriterText"></p><div class="signature">With lots of good wishes ❤️</div></div>
+    <button class="main-btn hidden-btn" id="memoryBtn">See The Memories <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="memoryScreen"><div class="section-content">
+    <p class="eyebrow">LITTLE MOMENTS</p><h2>Beautiful Memories <span>✨</span></h2><p class="section-subtitle">A collection of moments worth remembering.</p>
+    <div class="memory-grid">
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM (1).jpeg" alt="Beautiful memory one" loading="lazy"><div class="memory-overlay"><span>Memory One</span><small>A beautiful moment</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM.jpeg" alt="Beautiful memory two" loading="lazy"><div class="memory-overlay"><span>Memory Two</span><small>One to remember</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.35 PM.jpeg" alt="Beautiful memory three" loading="lazy"><div class="memory-overlay"><span>Memory Three</span><small>A special day</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM (2).jpeg" alt="Beautiful memory four" loading="lazy"><div class="memory-overlay"><span>Memory Four</span><small>Forever memorable</small></div></div>
+    </div><button class="main-btn" id="reasonsBtn">There's More ❤️ <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="reasonsScreen"><div class="section-content">
+    <p class="eyebrow">A FEW LITTLE THINGS</p><h2>Why You're Special <span>💖</span></h2><p class="section-subtitle">Four little things that make this day special.</p>
+    <div class="reasons-grid">
+      <article class="reason-card"><div class="reason-number">01</div><div class="reason-icon">✨</div><h3>Your Smile</h3><p>Some smiles have a way of making an ordinary moment feel special.</p></article>
+      <article class="reason-card"><div class="reason-number">02</div><div class="reason-icon">🌸</div><h3>Your Energy</h3><p>You bring your own little spark wherever you go.</p></article>
+      <article class="reason-card"><div class="reason-number">03</div><div class="reason-icon">💫</div><h3>Your Kindness</h3><p>Small acts of kindness can become someone's favorite memory.</p></article>
+      <article class="reason-card"><div class="reason-number">04</div><div class="reason-icon">🦋</div><h3>Your Uniqueness</h3><p>There is something wonderfully unique about simply being yourself.</p></article>
+    </div><button class="main-btn" id="questionBtn">One Last Thing... <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="questionScreen"><div class="question-content">
+    <div class="question-stars">✦ ✧ ✦ ✧ ✦</div><div class="question-icon">🎁</div><p class="eyebrow">FINAL SURPRISE</p>
+    <h1>Ready For The <span>Big Moment?</span></h1><p>One last surprise is waiting just for you.</p>
+    <button class="main-btn big-btn" id="finalBtn">YES, SHOW ME! ✨</button>
+  </div></section>
+
+  <section class="screen final-screen" id="finalScreen"><div class="fireworks" id="fireworks"></div><div class="final-content">
+    <div class="final-stars">✦ ✧ ✦ ✧ ✦</div><div class="cake"><div class="flame flame1"></div><div class="flame flame2"></div><div class="flame flame3"></div><div class="candle candle1"></div><div class="candle candle2"></div><div class="candle candle3"></div><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div></div>
+    <p class="eyebrow">TODAY IS YOUR DAY</p><h1>Happy Birthday <span>Wifeyy</span> 🎂</h1>
+    <p class="final-message">May your days be filled with happiness, beautiful memories, laughter, peaceful moments and countless reasons to smile.</p>
+    <div class="final-wish">✨ Stay Amazing. Keep Smiling. ✨</div><button class="main-btn" id="replayBtn">Experience Again ↻</button>
+  </div></section>
+
+  <div id="confettiContainer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
